@@ -1,0 +1,5 @@
+Time resolution is 1 ps
+Time = 0 ns | RX = 1 | TX = x
+Time = 42000 ns | RX = 1 | TX = 1
+Sending A...
+Time = 1000000 ns | RX = 0 | TX = 1

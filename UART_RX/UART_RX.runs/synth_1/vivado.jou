@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Thu Sep 24 09:57:01 2026
+# Process ID         : 32364
+# Current directory  : D:/VIVADO/UART_RX/UART_RX.runs/synth_1
+# Command line       : vivado.exe -log uart_rx.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source uart_rx.tcl
+# Log file           : D:/VIVADO/UART_RX/UART_RX.runs/synth_1/uart_rx.vds
+# Journal file       : D:/VIVADO/UART_RX/UART_RX.runs/synth_1\vivado.jou
+# Running On         : LAPTOP-FBTRJ96P
+# Platform           : Windows 11
+# Operating System   : 26200
+# Processor Detail   : AMD Ryzen 5 7235HS                             
+# CPU Frequency      : 3194 MHz
+# CPU Physical cores : 4
+# CPU Logical cores  : 8
+# Host memory        : 25439 MB
+# Swap memory        : 1610 MB
+# Total Virtual      : 27049 MB
+# Available Virtual  : 7660 MB
+#-----------------------------------------------------------
+source uart_rx.tcl -notrace
