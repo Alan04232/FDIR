@@ -1,0 +1,9 @@
+0.7
+2020.2
+Jun 16 2026
+11:10:11
+D:/VIVADO/mainproject/mainproject.sim/sim_1/behav/xsim/glbl.v,1773749341,verilog,,,,glbl,,,,,,,,
+D:/VIVADO/mainproject/mainproject.srcs/sim_1/new/mainproject_tb.v,1798530095,verilog,,,,testbench,,,../../../../../../2026.1/Vivado/data/rsb/busdef,,,,,
+D:/VIVADO/mainproject/mainproject.srcs/sources_1/new/main.v,1798530043,verilog,,D:/VIVADO/mainproject/mainproject.srcs/sources_1/new/mainproject.v,,main,,,../../../../../../2026.1/Vivado/data/rsb/busdef,,,,,
+D:/VIVADO/mainproject/mainproject.srcs/sources_1/new/mainproject.v,1798529804,verilog,,D:/VIVADO/mainproject/mainproject.srcs/sources_1/new/uart_tx.v,,uart_rx,,,../../../../../../2026.1/Vivado/data/rsb/busdef,,,,,
+D:/VIVADO/mainproject/mainproject.srcs/sources_1/new/uart_tx.v,1798529896,verilog,,D:/VIVADO/mainproject/mainproject.srcs/sim_1/new/mainproject_tb.v,,uart_tx,,,../../../../../../2026.1/Vivado/data/rsb/busdef,,,,,

@@ -1,0 +1,179 @@
+$date
+   Wed Oct  7 22:05:08 2026
+$end
+
+$version
+  2026.1
+  $dumpfile ("dump.vcd") 
+$end
+
+$timescale
+  1ps
+$end
+
+$scope module testbench $end
+$var reg 1 ! clk $end
+$var reg 1 " rst $end
+$var reg 1 # rx $end
+$var wire 1 $ tx $end
+$var reg 8 % received_data [7:0] $end
+$scope module dut $end
+$var wire 1 & clk $end
+$var wire 1 ' rst $end
+$var wire 1 ( rx $end
+$var reg 1 ) tx $end
+$var reg 2 * rx_state [1:0] $end
+$var reg 13 + rx_clk_count [12:0] $end
+$var reg 3 , rx_bit_count [2:0] $end
+$var reg 8 - rx_data [7:0] $end
+$var reg 1 . rx_done $end
+$var reg 2 / tx_state [1:0] $end
+$var reg 13 0 tx_clk_count [12:0] $end
+$var reg 3 1 tx_bit_count [2:0] $end
+$var reg 8 2 tx_data [7:0] $end
+$upscope $end
+$scope task uart_send_byte $end
+$var reg 8 3 data [7:0] $end
+$var integer 32 4 i [31:0] $end
+$upscope $end
+$scope task uart_receive_byte $end
+$var reg 8 5 data [7:0] $end
+$var integer 32 6 i [31:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+
+#0
+$dumpvars
+0!
+1"
+1#
+x$
+bx %
+0&
+1'
+1(
+x)
+bx *
+bx +
+bx ,
+bx -
+x.
+bx /
+bx 0
+bx 1
+bx 2
+bx 3
+bx 4
+bx 5
+bx 6
+$end
+
+#41666
+1!
+1$
+1&
+1)
+b0 *
+b0 +
+b0 ,
+b0 -
+0.
+b0 /
+b0 0
+b0 1
+b0 2
+
+#83332
+0!
+0&
+
+#124998
+1!
+1&
+
+#166664
+0!
+0&
+
+#208330
+1!
+1&
+
+#249996
+0!
+0&
+
+#291662
+1!
+1&
+
+#333328
+0!
+0&
+
+#374994
+1!
+1&
+
+#416660
+0!
+0&
+
+#458326
+1!
+1&
+
+#499992
+0!
+0&
+
+#541658
+1!
+1&
+
+#583324
+0!
+0&
+
+#624990
+1!
+1&
+
+#666656
+0!
+0&
+
+#708322
+1!
+1&
+
+#749988
+0!
+0&
+
+#791654
+1!
+0"
+1&
+0'
+
+#833320
+0!
+0&
+
+#874986
+1!
+1&
+
+#916652
+0!
+0&
+
+#958318
+1!
+1&
+
+#999984
+0!
+0&

@@ -1,0 +1,8 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/VIVADO/mainproject/mainproject.srcs/sources_1/new/main.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module main
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/VIVADO/mainproject/mainproject.srcs/sources_1/new/mainproject.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module uart_rx
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/VIVADO/mainproject/mainproject.srcs/sources_1/new/uart_tx.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module uart_tx
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/VIVADO/mainproject/mainproject.srcs/sim_1/new/mainproject_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module testbench

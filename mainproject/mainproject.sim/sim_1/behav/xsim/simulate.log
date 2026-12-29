@@ -1,0 +1,11 @@
+Time resolution is 1 ps
+Stopped at time : 0 fs : File "D:/VIVADO/mainproject/mainproject.srcs/sim_1/new/mainproject_tb.v" Line 9
+PASS: Received H
+PASS: Received E
+PASS: Received L
+PASS: Received L
+PASS: Received O
+UART ECHO TEST PASSED
+$finish called at time : 6354095 ns : File "D:/VIVADO/mainproject/mainproject.srcs/sim_1/new/mainproject_tb.v" Line 116
+The current simulation has finished. Please use 'restart' to begin a new simulation.
+$finish called at time : 6354095 ns : File "D:/VIVADO/mainproject/mainproject.srcs/sim_1/new/mainproject_tb.v" Line 116

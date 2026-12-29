@@ -1,0 +1,70 @@
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Tue Dec 29 13:02:38 2026
+# Process ID         : 30908
+# Current directory  : D:/VIVADO/mainproject
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent11684 D:\VIVADO\mainproject\mainproject.xpr
+# Log file           : D:/VIVADO/mainproject/vivado.log
+# Journal file       : D:/VIVADO/mainproject\vivado.jou
+# Running On         : LAPTOP-FBTRJ96P
+# Platform           : Windows 11
+# Operating System   : 26300
+# Processor Detail   : AMD Ryzen 5 7235HS                             
+# CPU Frequency      : 3194 MHz
+# CPU Physical cores : 4
+# CPU Logical cores  : 8
+# Host memory        : 25439 MB
+# Swap memory        : 1622 MB
+# Total Virtual      : 27061 MB
+# Available Virtual  : 9878 MB
+#-----------------------------------------------------------
+sstart_guiopen_project D:/VIVADO/mainproject/mainproject.xpr
+
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+close [ open D:/VIVADO/mainproject/mainproject.srcs/sources_1/new/uart_tx.v w ]
+add_files D:/VIVADO/mainproject/mainproject.srcs/sources_1/new/uart_tx.v
+update_compile_order -fileset sources_1
+close [ open D:/VIVADO/mainproject/mainproject.srcs/sources_1/new/main.v w ]
+add_files D:/VIVADO/mainproject/mainproject.srcs/sources_1/new/main.v
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+launch_simulation
+open_wave_config D:/VIVADO/mainproject/testbench_behav.wcfg
+source testbench.tcl
+add_bp {D:/VIVADO/mainproject/mainproject.srcs/sim_1/new/mainproject_tb.v} 9
+restart
+run 5 ms
+close_sim
+launch_simulation
+open_wave_config D:/VIVADO/mainproject/testbench_behav.wcfg
+source testbench.tcl
+remove_bps
+remove_bps -help
+report_bps
+remove_bps -all
+report_bps
+restart
+run 10 ms
+reset_run synth_1
+launch_runs synth_1 -jobs 4
+wait_on_run synth_1
+open_hw_manager
+connect_hw_server -allow_non_jtag
+open_hw_target
+current_hw_device [get_hw_devices xc7a100t_0]
+refresh_hw_device -update_hw_probes false [lindex [get_hw_devices xc7a100t_0] 0]
+launch_runs impl_1 -to_step write_bitstream -jobs 4
+wait_on_run impl_1
+set_property PROBES.FILE {} [get_hw_devices xc7a100t_0]
+set_property FULL_PROBES.FILE {} [get_hw_devices xc7a100t_0]
+set_property PROGRAM.FILE {D:/VIVADO/mainproject/mainproject.runs/impl_1/main.bit} [get_hw_devices xc7a100t_0]
+program_hw_devices [get_hw_devices xc7a100t_0]
+refresh_hw_device [lindex [get_hw_devices xc7a100t_0] 0]
+open_run impl_1
+run 10 ms
+close_sim
